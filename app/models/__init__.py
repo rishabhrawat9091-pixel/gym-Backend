@@ -1,0 +1,86 @@
+"""ORM models registry."""
+
+from app.models.ai import AIChat, AIUsage, ChatRole, DietPlan, WorkoutPlan
+from app.models.audit import AuditLog
+from app.models.fitness import Attendance, Exercise, Streak, WorkoutLog
+from app.models.member import Consent, ConsentType, MemberProfile
+from app.models.reminder import Reminder, ReminderChannel, ReminderType
+from app.models.social import (
+    ActivityEvent,
+    ActivityType,
+    Block,
+    Challenge,
+    ChallengeMetric,
+    DirectMessage,
+    FloorBriefing,
+    FloorPresence,
+    Friendship,
+    FriendshipStatus,
+    InviteCode,
+    MusicPlatform,
+    Participant,
+    Playlist,
+    WorkoutReaction,
+    Report,
+    ReportCategory,
+    ReportStatus,
+)
+from app.models.subscription import (
+    Payment,
+    PaymentMethod,
+    PaymentStatus,
+    Subscription,
+    SubscriptionPlan,
+    SubscriptionStatus,
+)
+from app.models.trainer import AssignedBy, Assignment, Trainer
+from app.models.user import RefreshToken, User, UserRole
+
+__all__ = [
+    "AIChat",
+    "AIUsage",
+    "AssignedBy",
+    "Assignment",
+    "Attendance",
+    "ActivityEvent",
+    "ActivityType",
+    "AuditLog",
+    "Block",
+    "Challenge",
+    "ChallengeMetric",
+    "ChatRole",
+    "Consent",
+    "ConsentType",
+    "DietPlan",
+    "DirectMessage",
+    "FloorBriefing",
+    "FloorPresence",
+    "Exercise",
+    "Friendship",
+    "FriendshipStatus",
+    "InviteCode",
+    "MemberProfile",
+    "MusicPlatform",
+    "Participant",
+    "Payment",
+    "PaymentMethod",
+    "PaymentStatus",
+    "Playlist",
+    "RefreshToken",
+    "Reminder",
+    "ReminderChannel",
+    "ReminderType",
+    "Report",
+    "ReportCategory",
+    "ReportStatus",
+    "Streak",
+    "Subscription",
+    "SubscriptionPlan",
+    "SubscriptionStatus",
+    "Trainer",
+    "User",
+    "UserRole",
+    "WorkoutLog",
+    "WorkoutReaction",
+    "WorkoutPlan",
+]
